@@ -49,7 +49,7 @@ if err := tx.InjectSignatures(signatures, serializedPublicKey); err != nil {
 ```
 
 ### Submitting a signed tx:
-```
+```go
 txHash, err := client.SubmitSignedTx(tx);
 if err != nil {
     // Handle error
@@ -58,7 +58,7 @@ if err != nil {
 
 ### Retrieving UTXOs that can be used in future transactions
 
-```
+```go
 // this address should be either recipient.Address or refundAddress
 utxo := tx.OutputUTXO(address)
 ```
